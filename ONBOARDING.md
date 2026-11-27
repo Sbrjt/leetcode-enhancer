@@ -35,7 +35,7 @@ How to load:
 
 - Chrome: go to `chrome://extensions`, turn on devoloper mode and click on "Load unpacked". [Video](https://youtu.be/Ta-YTDhiBIQ?t=82).
 
-- Firefox: go to `about:debugging#/runtime/this-firefox` and click on "Load Temporary Add-on". [Doc](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox).
+- Firefox: go to `about:debugging#/runtime/this-firefox` and click on "Load Temporary Add-on". [Doc](https://extensionworkshop.com/documentation/develop/temporary-installation-in-firefox) / [Video](https://youtu.be/J7el77F1ckg?si=4K26WN7WOn0hUpVl).
 
 - Select suitable build in `.output/` folder.
 
