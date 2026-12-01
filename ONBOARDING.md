@@ -8,7 +8,6 @@ Clone the repo and install dependencies:
 ```bash
 git clone https://github.com/Sbrjt/leetcode-enhancer
 cd leetcode-enhancer
-cp .env.example .env
 
 npm i
 ```
