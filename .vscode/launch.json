@@ -1,0 +1,31 @@
+{
+    "compounds": [
+        {
+            "configurations": [
+                "Run WXT Dev",
+                "Attach to WXT Background SW"
+            ],
+            "name": "WXT Dev + Debug SW",
+            "stopAll": true
+        }
+    ],
+    "configurations": [
+        {
+            "name": "Attach to WXT Background SW",
+            "port": 9222,
+            "request": "attach",
+            "targetTypes": [
+                "service_worker"
+            ],
+            "type": "chrome",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "command": "npm run dev",
+            "name": "Run WXT Dev",
+            "request": "launch",
+            "type": "node-terminal"
+        }
+    ],
+    "version": "0.2.0"
+}

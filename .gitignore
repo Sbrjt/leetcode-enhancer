@@ -14,12 +14,11 @@ stats-*.json
 .wxt
 web-ext.config.ts
 
-.vscode/*
 .env
-
+.vscode/*
 .scripts/
 
 # Playwright
-/test-results/
+.test-results/
 /playwright-report/
 .chrome-data
